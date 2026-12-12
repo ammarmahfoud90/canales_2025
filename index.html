@@ -54,6 +54,7 @@
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution:'&copy; OpenStreetMap contributors', maxZoom:19
     }).addTo(map);
+    map.attributionControl.addAttribution('Desarrollo: Ammar Mahfoud · Administración Provincial del Agua (Chaco), 2025');
 
     // 2. Botón para centrar en toda la red
     const Center = L.Control.extend({
